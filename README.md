@@ -105,3 +105,15 @@ Fall 2026
 Author
 
 Christian Casarrubias
+
+References
+
+Digilent, Zybo Z7 Reference Manual.
+Digilent, Zybo Z7 Master XDC Constraints.
+Benewake, TFmini Plus LiDAR — Manufacturer Documentation.
+AMD Xilinx, Zynq-7000 SoC Technical Reference Manual (UG585).
+AMD Xilinx, AXI GPIO Product Guide (PG144).
+AMD Xilinx, Vivado Design Suite Documentation.
+AMD Xilinx, Vitis Embedded Software Development Documentation.
+Raspberry Pi, Raspberry Pi Hardware and GPIO Documentation.
+California State University, Northridge, ECE 520/L — System-on-Chip Design with Lab: Final Project Guidelines, Fall 2026.
